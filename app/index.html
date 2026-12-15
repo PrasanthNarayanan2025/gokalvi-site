@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GoKalvi TNPSC – Google Play-இல் இலவசமாகப் பதிவிறக்குங்கள்</title>
+<meta name="description" content="GoKalvi TNPSC – TNPSC குரூப் 4, குரூப் 2/2A, VAO தேர்வுப் பயிற்சி, தமிழிலும் ஆங்கிலத்திலும். 10 ஜனவரி 2027 வரை அனைவருக்கும் இலவசம்.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://gokalvi.com/app/">
+<link rel="icon" href="https://gokalvi.com/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="https://gokalvi.com/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GoKalvi TNPSC – இலவசமாகப் பதிவிறக்குங்கள்">
+<meta property="og:description" content="TNPSC குரூப் 4 முந்தைய ஆண்டு வினாக்கள், TNPSC இறுதி விடைக்குறிப்புடன். 10 ஜனவரி 2027 வரை இலவசம்.">
+<meta property="og:image" content="https://gokalvi.com/assets/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#4285F4; --red:#EA4335; --yellow:#FBBC05; --green:#34A853;
+  --ink:#1f1f1f; --muted:#5f6368; --bg:#ffffff; --card:#ffffffcc; --line:#e8eaed;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans Tamil","Poppins",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;overflow-x:hidden;padding-bottom:92px}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+/* animated Google-colour background */
+.sky{position:fixed;inset:0;z-index:-1;overflow:hidden;background:#fff}
+.blob{position:absolute;width:46vmax;height:46vmax;border-radius:50%;filter:blur(70px);opacity:.22;animation:float 18s ease-in-out infinite}
+.b1{background:var(--blue);top:-18vmax;left:-12vmax}
+.b2{background:var(--red);top:8vmax;right:-16vmax;animation-delay:-5s}
+.b3{background:var(--yellow);bottom:-20vmax;left:10vmax;animation-delay:-9s}
+.b4{background:var(--green);bottom:-14vmax;right:-8vmax;animation-delay:-13s}
+@keyframes float{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(4vmax,3vmax) scale(1.08)}66%{transform:translate(-3vmax,2vmax) scale(.95)}}
+@media (prefers-reduced-motion:reduce){.blob,.pulse,.ring{animation:none!important}}
+
+/* top bar */
+header{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Poppins,sans-serif;font-weight:600;font-size:18px}
+.brand img{width:40px;height:40px;border-radius:12px;box-shadow:0 2px 8px #0002}
+.g{background:linear-gradient(90deg,var(--blue),var(--red),var(--yellow),var(--green));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lang{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font:500 14px Poppins,sans-serif;cursor:pointer}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:18px 0 40px}
+.count{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 16px 6px 6px;font-weight:600;font-size:15px;box-shadow:0 4px 18px #4285f41f}
+.count b{display:inline-grid;place-items:center;min-width:44px;height:36px;padding:0 8px;border-radius:999px;color:#fff;background:linear-gradient(135deg,var(--red),var(--yellow));font:700 18px Poppins,sans-serif}
+h1{font-size:clamp(30px,5.4vw,52px);line-height:1.2;margin:18px 0 14px;font-weight:700;letter-spacing:-.3px}
+.lead{font-size:clamp(17px,2.2vw,20px);color:var(--muted);max-width:560px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:26px}
+.btn{position:relative;display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#fff;background:#1f1f1f;border-radius:16px;padding:14px 26px 14px 18px;font-weight:600;font-size:18px;box-shadow:0 10px 30px #0003;transition:transform .15s ease,box-shadow .15s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px #0004}
+.btn:active{transform:translateY(0)}
+.btn small{display:block;font:500 12px Poppins,sans-serif;opacity:.8;letter-spacing:.3px}
+.btn .t{line-height:1.25}
+.play{width:30px;height:30px;flex:none}
+.ring{position:absolute;inset:-4px;border-radius:20px;padding:3px;background:conic-gradient(var(--blue),var(--red),var(--yellow),var(--green),var(--blue));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spin 4s linear infinite;pointer-events:none}
+@keyframes spin{to{filter:hue-rotate(360deg)}}
+.free{font-weight:600;color:var(--green)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{font-size:14px;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--line)}
+.chip i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px;vertical-align:middle}
+
+/* phone */
+.phone{justify-self:center;position:relative;width:min(300px,78vw);aspect-ratio:580/918;border-radius:38px;background:#111;padding:10px;box-shadow:0 30px 60px #0003,0 0 0 1px #0002}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:30px;display:block;background:#fff}
+.phone:before{content:"";position:absolute;inset:-18px;border-radius:52px;background:conic-gradient(from 200deg,var(--blue),var(--red),var(--yellow),var(--green),var(--blue));filter:blur(28px);opacity:.35;z-index:-1}
+.badge{position:absolute;background:#fff;border-radius:14px;padding:8px 12px;font-size:13px;font-weight:600;box-shadow:0 8px 24px #0002;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.badge .d{width:10px;height:10px;border-radius:50%}
+.bd1{top:14%;left:-26%}.bd2{bottom:20%;right:-22%}.bd3{bottom:6%;left:-14%}
+.pulse{animation:pulse 3s ease-in-out infinite}
+@keyframes pulse{50%{transform:translateY(-6px)}}
+
+/* features */
+section{padding:34px 0}
+h2{font-size:clamp(24px,3.4vw,32px);margin-bottom:18px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:20px;padding:20px;transition:transform .2s ease,box-shadow .2s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #0001}
+.ic{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;color:#fff;font:700 20px Poppins,sans-serif;margin-bottom:12px}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p{color:var(--muted);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 18px 18px 64px;position:relative}
+.step:before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:16px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font:700 16px Poppins,sans-serif}
+.step:nth-child(1):before{background:var(--blue)}.step:nth-child(2):before{background:var(--red)}.step:nth-child(3):before{background:var(--green)}
+.final{text-align:center;background:#fff;border:1px solid var(--line);border-radius:28px;padding:34px 20px;box-shadow:0 20px 50px #4285f41a}
+.final .cta{justify-content:center}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:30px 0 10px}
+footer a{color:var(--blue);text-decoration:none}
+
+/* sticky install bar (phones) */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:10;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#ffffffee;backdrop-filter:blur(10px);border-top:1px solid var(--line);display:none;align-items:center;gap:12px;transform:translateY(110%);transition:transform .3s ease}
+.bar.show{transform:none}
+.bar img{width:42px;height:42px;border-radius:12px}
+.bar .tx{flex:1;line-height:1.25;font-size:14px}
+.bar .tx b{display:block;font-size:15px}
+.bar a{text-decoration:none;color:#fff;background:var(--green);border-radius:999px;padding:11px 18px;font-weight:700;font-size:15px;white-space:nowrap}
+
+[data-en]{display:none!important}
+html[lang=en] [data-ta]{display:none!important}
+html[lang=en] [data-en]{display:revert!important}
+html[lang=en] .btn small[data-en]{display:block!important}
+html[lang=en] body{font-family:"Poppins","Noto Sans Tamil",system-ui,sans-serif}
+
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;text-align:center;gap:34px}
+  .lead{margin:0 auto}
+  .cta,.chips{justify-content:center}
+  .grid,.steps{grid-template-columns:1fr}
+  .bd1{left:-10%}.bd2{right:-8%}.bd3{left:-4%}
+  .bar{display:flex}
+}
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="blob b4"></div></div>
+
+<div class="wrap">
+  <header>
+    <a class="brand" href="https://gokalvi.com/"><img src="https://gokalvi.com/assets/icon-192.png" alt=""><span><span class="g">GoKalvi</span> TNPSC</span></a>
+    <button class="lang" id="lang" type="button" aria-label="Switch language">English</button>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <span class="count" id="count" hidden><b id="days">–</b>
+          <span data-ta>நாள்களில் குரூப் 4 தேர்வு</span>
+          <span data-en>days left to the Group 4 exam</span>
+        </span>
+        <h1 data-ta>TNPSC தேர்வுக்கு <span class="g">GoKalvi</span>-உடன் இன்றே தயாராகுங்கள்</h1>
+        <h1 data-en>Prepare for TNPSC with <span class="g">GoKalvi</span> – starting today</h1>
+        <p class="lead" data-ta>குரூப் 4, குரூப் 2/2A, VAO – முந்தைய ஆண்டு வினாக்கள், TNPSC இறுதி விடைக்குறிப்புடன் விளக்கம். தமிழிலும் ஆங்கிலத்திலும். <span class="free">10 ஜனவரி 2027 வரை அனைவருக்கும் இலவசம்.</span></p>
+        <p class="lead" data-en>Group 4, Group 2/2A and VAO – previous years' questions with answers from TNPSC's final keys and explanations, in Tamil and English. <span class="free">Free for everyone until 10 January 2027.</span></p>
+        <div class="cta">
+          <a class="btn install" href="https://play.google.com/store/apps/details?id=com.prasa.tutor" rel="noopener">
+            <span class="ring" aria-hidden="true"></span>
+            <svg class="play" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M7 5.5 27.5 26 7 46.5c-.6-.4-1-1.1-1-2V7.5c0-.9.4-1.6 1-2z"/><path fill="#34A853" d="M34.3 19.2 27.5 26 7 5.5c.3-.2.7-.3 1.1-.3.4 0 .8.1 1.2.3l25 13.7z"/><path fill="#EA4335" d="M34.3 32.8 9.3 46.5c-.4.2-.8.3-1.2.3-.4 0-.8-.1-1.1-.3L27.5 26l6.8 6.8z"/><path fill="#FBBC05" d="M42 26c0 .9-.5 1.7-1.3 2.1l-6.4 3.7-7.4-7.3 7.4-7.3 6.4 3.6c.8.5 1.3 1.3 1.3 2.2z"/></svg>
+            <span class="t"><small data-ta>இலவசம் · Google Play</small><small data-en>FREE · GET IT ON GOOGLE PLAY</small><span data-ta>இப்போதே பதிவிறக்குங்கள்</span><span data-en>Install now</span></span>
+          </a>
+        </div>
+        <div class="chips">
+          <span class="chip"><i style="background:var(--blue)"></i><span data-ta>4,300+ முந்தைய வினாக்கள்</span><span data-en>4,300+ past questions</span></span>
+          <span class="chip"><i style="background:var(--red)"></i><span data-ta>OMR பயிற்சி</span><span data-en>OMR practice</span></span>
+          <span class="chip"><i style="background:var(--yellow)"></i><span data-ta>கணக்கு எதுவும் தேவையில்லை</span><span data-en>No account needed</span></span>
+          <span class="chip"><i style="background:var(--green)"></i><span data-ta>தமிழ் + English</span><span data-en>Tamil + English</span></span>
+        </div>
+      </div>
+
+      <div class="phone" aria-hidden="true">
+        <img src="https://gokalvi.com/assets/screen-home.png" alt="">
+        <span class="badge bd1 pulse"><span class="d" style="background:var(--green)"></span><span data-ta>TNPSC இறுதி விடைக்குறிப்பு</span><span data-en>TNPSC final keys</span></span>
+        <span class="badge bd2 pulse" style="animation-delay:-1s"><span class="d" style="background:var(--blue)"></span><span data-ta>AI ஆசிரியர்</span><span data-en>AI tutor</span></span>
+        <span class="badge bd3 pulse" style="animation-delay:-2s"><span class="d" style="background:var(--red)"></span><span data-ta>சமச்சீர் 6–12</span><span data-en>Samacheer 6–12</span></span>
+      </div>
+    </div>
+
+    <section>
+      <h2 data-ta>செயலியில் என்ன இருக்கிறது?</h2>
+      <h2 data-en>What's inside</h2>
+      <div class="grid">
+        <div class="card"><div class="ic" style="background:var(--blue)">?</div>
+          <h3 data-ta>முந்தைய ஆண்டு வினாக்கள்</h3><h3 data-en>Previous years' questions</h3>
+          <p data-ta>குரூப் 1, 2, 2A, 4, VAO – 4,300+ வினாக்கள். தேர்வுத்தாளில் உள்ளபடியே வினா, TNPSC இறுதி விடைக்குறிப்பின் விடை, சமச்சீர் பாடநூலுடன் சரிபார்த்த விளக்கம்.</p>
+          <p data-en>4,300+ questions from Group 1, 2, 2A, 4 and VAO – as printed in the paper, with the answer from TNPSC's final key and an explanation checked against the Samacheer textbooks.</p></div>
+        <div class="card"><div class="ic" style="background:var(--red)">✓</div>
+          <h3 data-ta>OMR முழுத்தேர்வுப் பயிற்சி</h3><h3 data-en>Full papers on an OMR sheet</h3>
+          <p data-ta>தேர்வு அறையில் எழுதுவது போலவே முழு வினாத்தாளை OMR தாளில் பயிற்சி செய்யுங்கள்.</p>
+          <p data-en>Practise whole papers on an OMR sheet, just like in the exam hall.</p></div>
+        <div class="card"><div class="ic" style="background:var(--yellow)">∑</div>
+          <h3 data-ta>திறனறிவு – படிப்படியான தீர்வு</h3><h3 data-en>Aptitude with steps</h3>
+          <p data-ta>1,200+ இருமொழி வினாக்கள், படிப்படியான தீர்வுகள், குறுக்குவழிகளுடன்.</p>
+          <p data-en>1,200+ bilingual questions with step-by-step solutions and shortcuts.</p></div>
+        <div class="card"><div class="ic" style="background:var(--green)">அ</div>
+          <h3 data-ta>பொதுத்தமிழ் + சமச்சீர் பாடங்கள்</h3><h3 data-en>General Tamil + Samacheer lessons</h3>
+          <p data-ta>இலக்கணம், இலக்கியம், இந்திய அரசியலமைப்பு – சமச்சீர் 6 முதல் 12 வகுப்புப் பாடநூல்களின்படி.</p>
+          <p data-en>Grammar, literature and the Indian Constitution, following the Samacheer Class 6–12 textbooks.</p></div>
+        <div class="card"><div class="ic" style="background:var(--blue)">AI</div>
+          <h3 data-ta>AI ஆசிரியர் (Ask)</h3><h3 data-en>AI tutor (Ask)</h3>
+          <p data-ta>எந்த TNPSC தலைப்பையும் தமிழிலோ ஆங்கிலத்திலோ கேளுங்கள் – பாடநூல் ஆதாரத்துடன் விடை.</p>
+          <p data-en>Ask any TNPSC topic in Tamil or English – answers come from the textbooks, with the source.</p></div>
+        <div class="card"><div class="ic" style="background:var(--red)">★</div>
+          <h3 data-ta>நடப்பு நிகழ்வுகள்</h3><h3 data-en>Current affairs</h3>
+          <p data-ta>ஒவ்வொரு மாதமும் இருமொழி நடப்பு நிகழ்வுகள், வினாக்களுடன்.</p>
+          <p data-en>Bilingual current-affairs facts and questions every month.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-ta>மூன்றே படிகள்</h2>
+      <h2 data-en>Three simple steps</h2>
+      <div class="steps">
+        <div class="step"><b data-ta>Install பொத்தானைத் தொடுங்கள்</b><b data-en>Tap Install</b><p data-ta>Google Play நேரடியாகத் திறக்கும்.</p><p data-en>Google Play opens directly.</p></div>
+        <div class="step"><b data-ta>GoKalvi-ஐத் திறங்கள்</b><b data-en>Open GoKalvi</b><p data-ta>கணக்கு, கடவுச்சொல் எதுவும் தேவையில்லை.</p><p data-en>No account or password needed.</p></div>
+        <div class="step"><b data-ta>இன்றே பயிற்சியைத் தொடங்குங்கள்</b><b data-en>Start practising today</b><p data-ta>10 ஜனவரி 2027 வரை எல்லாம் இலவசம்.</p><p data-en>Everything is free until 10 January 2027.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="final">
+        <h2 data-ta>ஒவ்வொரு நாளும் முக்கியம் – <span class="g">இன்றே தொடங்குங்கள்</span></h2>
+        <h2 data-en>Every day counts – <span class="g">start today</span></h2>
+        <div class="cta">
+          <a class="btn install" href="https://play.google.com/store/apps/details?id=com.prasa.tutor" rel="noopener"><span class="ring" aria-hidden="true"></span>
+            <svg class="play" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M7 5.5 27.5 26 7 46.5c-.6-.4-1-1.1-1-2V7.5c0-.9.4-1.6 1-2z"/><path fill="#34A853" d="M34.3 19.2 27.5 26 7 5.5c.3-.2.7-.3 1.1-.3.4 0 .8.1 1.2.3l25 13.7z"/><path fill="#EA4335" d="M34.3 32.8 9.3 46.5c-.4.2-.8.3-1.2.3-.4 0-.8-.1-1.1-.3L27.5 26l6.8 6.8z"/><path fill="#FBBC05" d="M42 26c0 .9-.5 1.7-1.3 2.1l-6.4 3.7-7.4-7.3 7.4-7.3 6.4 3.6c.8.5 1.3 1.3 1.3 2.2z"/></svg>
+            <span class="t"><small data-ta>இலவசம் · Google Play</small><small data-en>FREE · GET IT ON GOOGLE PLAY</small><span data-ta>இப்போதே பதிவிறக்குங்கள்</span><span data-en>Install now</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p data-ta>GoKalvi ஒரு தனியார் செயலி; TNPSC / தமிழ்நாடு அரசுடன் தொடர்புடையது அல்ல.</p>
+    <p data-en>GoKalvi is an independent study app. It is not affiliated with or endorsed by TNPSC or the Government of Tamil Nadu.</p>
+    <p><a href="https://gokalvi.com/">gokalvi.com</a> · <a href="https://gokalvi.com/privacy.html">Privacy</a> · <a href="https://gokalvi.com/terms.html">Terms</a> · admin@gokalvi.com</p>
+  </footer>
+</div>
+
+<div class="bar" id="bar">
+  <img src="https://gokalvi.com/assets/icon-192.png" alt="">
+  <span class="tx"><b>GoKalvi TNPSC</b><span data-ta>10 ஜன 2027 வரை இலவசம்</span><span data-en>Free until 10 Jan 2027</span></span>
+  <a class="install" href="https://play.google.com/store/apps/details?id=com.prasa.tutor" rel="noopener"><span data-ta>Install</span><span data-en>Install</span></a>
+</div>
+
+<script>
+(function(){
+  // Language: Tamil first; remember the visitor's choice when storage works.
+  var root=document.documentElement, btn=document.getElementById('lang');
+  function setLang(l){root.lang=l;btn.textContent=l==='ta'?'English':'தமிழ்';try{localStorage.setItem('gk_lang',l)}catch(e){}}
+  var saved=null;try{saved=localStorage.getItem('gk_lang')}catch(e){}
+  setLang(saved==='en'?'en':'ta');
+  btn.addEventListener('click',function(){setLang(root.lang==='ta'?'en':'ta')});
+
+  // Play link with a tracking tag taken from ?src= (only known values are allowed).
+  var p=new URLSearchParams(location.search);
+  var allowed={instagram:1,facebook:1,youtube:1,whatsapp:1,telegram:1,website:1};
+  var src=(p.get('src')||'').toLowerCase(); if(!allowed[src]) src='website';
+  var camp=(p.get('c')||'landing').toLowerCase().replace(/[^a-z0-9_]/g,'').slice(0,40)||'landing';
+  var med=src==='website'?'referral':(p.get('m')==='organic'?'organic':'paid');
+  var ref='utm_source='+src+'&utm_medium='+med+'&utm_campaign='+camp;
+  var url='https://play.google.com/store/apps/details?id=com.prasa.tutor&referrer='+encodeURIComponent(ref);
+  document.querySelectorAll('a.install').forEach(function(a){a.href=url});
+
+  // Live countdown to the Group 4 exam on 10 January 2027 (India time).
+  var exam=Date.UTC(2027,0,10,0,0,0)-5.5*3600*1000;
+  var now=Date.now();
+  var startToday=now-((now+5.5*3600*1000)%86400000);
+  var d=Math.round((exam-startToday)/86400000);
+  if(d>0){document.getElementById('days').textContent=d;document.getElementById('count').hidden=false;}
+
+  // Sticky install bar appears once the first button scrolls out of view.
+  var bar=document.getElementById('bar'), first=document.querySelector('.hero .install');
+  if('IntersectionObserver' in window){new IntersectionObserver(function(e){bar.classList.toggle('show',!e[0].isIntersecting)}).observe(first);} else bar.classList.add('show');
+})();
+</script>
+</body>
+</html>
