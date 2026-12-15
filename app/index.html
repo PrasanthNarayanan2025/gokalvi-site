@@ -101,6 +101,25 @@ footer a{color:var(--blue);text-decoration:none}
 .bar .tx b{display:block;font-size:15px}
 .bar a{text-decoration:none;color:#fff;background:var(--green);border-radius:999px;padding:11px 18px;font-weight:700;font-size:15px;white-space:nowrap}
 
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:24px}
+.st{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 10px;text-align:center;box-shadow:0 6px 18px #0000000a}
+.st b{display:block;font:700 26px Poppins,sans-serif;line-height:1.1}
+.st span{font-size:13px;color:var(--muted);line-height:1.3;display:block;margin-top:4px}
+.inspire .quote{border-radius:28px;padding:30px 24px;text-align:center;font-size:clamp(19px,2.6vw,26px);font-weight:600;line-height:1.55;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(90deg,var(--blue),var(--red),var(--yellow),var(--green)) border-box;border:3px solid transparent}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.plan{position:relative;background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px 22px 22px}
+.plan.pro{border:2px solid var(--blue);box-shadow:0 18px 40px #4285f42e}
+.plan .tag{position:absolute;top:-13px;left:20px;color:#fff;font:600 13px Poppins,"Noto Sans Tamil",sans-serif;padding:4px 12px;border-radius:999px}
+.plan h3{font-size:20px;margin-bottom:6px}
+.price{font:700 40px Poppins,sans-serif;margin:4px 0}
+.price small{font:500 15px "Noto Sans Tamil",Poppins,sans-serif;color:var(--muted)}
+.plan .sub{color:var(--muted);font-size:14px;margin-bottom:10px}
+.plan ul{list-style:none;display:grid;gap:8px;margin-top:10px}
+.plan li{padding-left:28px;position:relative;font-size:15px}
+.plan li:before{content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--green);color:#fff;font:700 12px/20px Poppins,sans-serif;text-align:center}
+.note{color:var(--muted);font-size:13px;margin-top:12px;text-align:center}
+@media (max-width:860px){.stats{grid-template-columns:repeat(2,1fr)}.plans{grid-template-columns:1fr}}
 [data-en]{display:none!important}
 html[lang=en] [data-ta]{display:none!important}
 html[lang=en] [data-en]{display:revert!important}
@@ -135,8 +154,8 @@ html[lang=en] body{font-family:"Poppins","Noto Sans Tamil",system-ui,sans-serif}
         </span>
         <h1 data-ta>TNPSC தேர்வுக்கு <span class="g">GoKalvi</span>-உடன் இன்றே தயாராகுங்கள்</h1>
         <h1 data-en>Prepare for TNPSC with <span class="g">GoKalvi</span> – starting today</h1>
-        <p class="lead" data-ta>குரூப் 4, குரூப் 2/2A, VAO – முந்தைய ஆண்டு வினாக்கள், TNPSC இறுதி விடைக்குறிப்புடன் விளக்கம். தமிழிலும் ஆங்கிலத்திலும். <span class="free">10 ஜனவரி 2027 வரை அனைவருக்கும் இலவசம்.</span></p>
-        <p class="lead" data-en>Group 4, Group 2/2A and VAO – previous years' questions with answers from TNPSC's final keys and explanations, in Tamil and English. <span class="free">Free for everyone until 10 January 2027.</span></p>
+        <p class="lead" data-ta>குரூப் 4, குரூப் 2/2A, குரூப் 1, VAO – 4,649 முந்தைய ஆண்டு வினாக்கள், TNPSC இறுதி விடைக்குறிப்புடன் விளக்கம். தமிழிலும் ஆங்கிலத்திலும். <span class="free">10 ஜனவரி 2027 வரை அனைவருக்கும் இலவசம்.</span></p>
+        <p class="lead" data-en>Group 4, Group 2/2A, Group 1 and VAO – 4,649 previous years' questions with answers from TNPSC's final keys and explanations, in Tamil and English. <span class="free">Free for everyone until 10 January 2027.</span></p>
         <div class="cta">
           <a class="btn install" href="https://play.google.com/store/apps/details?id=com.prasa.tutor" rel="noopener">
             <span class="ring" aria-hidden="true"></span>
@@ -144,11 +163,11 @@ html[lang=en] body{font-family:"Poppins","Noto Sans Tamil",system-ui,sans-serif}
             <span class="t"><small data-ta>இலவசம் · Google Play</small><small data-en>FREE · GET IT ON GOOGLE PLAY</small><span data-ta>இப்போதே பதிவிறக்குங்கள்</span><span data-en>Install now</span></span>
           </a>
         </div>
-        <div class="chips">
-          <span class="chip"><i style="background:var(--blue)"></i><span data-ta>4,300+ முந்தைய வினாக்கள்</span><span data-en>4,300+ past questions</span></span>
-          <span class="chip"><i style="background:var(--red)"></i><span data-ta>OMR பயிற்சி</span><span data-en>OMR practice</span></span>
-          <span class="chip"><i style="background:var(--yellow)"></i><span data-ta>கணக்கு எதுவும் தேவையில்லை</span><span data-en>No account needed</span></span>
-          <span class="chip"><i style="background:var(--green)"></i><span data-ta>தமிழ் + English</span><span data-en>Tamil + English</span></span>
+        <div class="stats">
+          <div class="st"><b style="color:var(--blue)" data-n="4649">4,649</b><span data-ta>முந்தைய ஆண்டு வினாக்கள்</span><span data-en>past TNPSC questions</span></div>
+          <div class="st"><b style="color:var(--red)" data-n="7174">7,174</b><span data-ta>பாடவாரிப் பயிற்சி வினாக்கள்</span><span data-en>subject practice questions</span></div>
+          <div class="st"><b style="color:#e3a400" data-n="9752">9,752</b><span data-ta>TNPSC குறிப்புப் பக்கங்கள்</span><span data-en>pages of TNPSC notes</span></div>
+          <div class="st"><b style="color:var(--green)" data-n="148">148</b><span data-ta>சமச்சீர் பாடநூல்கள் 6–12</span><span data-en>Samacheer books, Class 6–12</span></div>
         </div>
       </div>
 
@@ -161,34 +180,97 @@ html[lang=en] body{font-family:"Poppins","Noto Sans Tamil",system-ui,sans-serif}
     </div>
 
     <section>
-      <h2 data-ta>செயலியில் என்ன இருக்கிறது?</h2>
-      <h2 data-en>What's inside</h2>
+      <h2 data-ta>ஒரே செயலியில் <span class="g">முழுத் தயாரிப்பு</span></h2>
+      <h2 data-en>Your <span class="g">complete preparation</span> in one app</h2>
       <div class="grid">
         <div class="card"><div class="ic" style="background:var(--blue)">?</div>
-          <h3 data-ta>முந்தைய ஆண்டு வினாக்கள்</h3><h3 data-en>Previous years' questions</h3>
-          <p data-ta>குரூப் 1, 2, 2A, 4, VAO – 4,300+ வினாக்கள். தேர்வுத்தாளில் உள்ளபடியே வினா, TNPSC இறுதி விடைக்குறிப்பின் விடை, சமச்சீர் பாடநூலுடன் சரிபார்த்த விளக்கம்.</p>
-          <p data-en>4,300+ questions from Group 1, 2, 2A, 4 and VAO – as printed in the paper, with the answer from TNPSC's final key and an explanation checked against the Samacheer textbooks.</p></div>
+          <h3 data-ta>முந்தைய ஆண்டு வினாக்கள் – 4,649</h3><h3 data-en>Past questions – 4,649</h3>
+          <p data-ta>குரூப் 4 (2011–2025) 1,967 வினாக்கள், குரூப் 1, 2, 2A உள்ளிட்ட பிற TNPSC தேர்வுகள் (1996–2026) 2,682 வினாக்கள். தேர்வுத்தாளில் உள்ளபடியே வினா, TNPSC இறுதி விடைக்குறிப்பின் விடை, சமச்சீர் பாடநூலுடன் சரிபார்த்த விளக்கம்.</p>
+          <p data-en>1,967 Group 4 questions (2011–2025) and 2,682 from other TNPSC exams incl. Group 1, 2 and 2A (1996–2026) – as printed, with the answer from TNPSC’s final key and an explanation checked against the Samacheer books.</p></div>
         <div class="card"><div class="ic" style="background:var(--red)">✓</div>
           <h3 data-ta>OMR முழுத்தேர்வுப் பயிற்சி</h3><h3 data-en>Full papers on an OMR sheet</h3>
-          <p data-ta>தேர்வு அறையில் எழுதுவது போலவே முழு வினாத்தாளை OMR தாளில் பயிற்சி செய்யுங்கள்.</p>
-          <p data-en>Practise whole papers on an OMR sheet, just like in the exam hall.</p></div>
-        <div class="card"><div class="ic" style="background:var(--yellow)">∑</div>
-          <h3 data-ta>திறனறிவு – படிப்படியான தீர்வு</h3><h3 data-en>Aptitude with steps</h3>
-          <p data-ta>1,200+ இருமொழி வினாக்கள், படிப்படியான தீர்வுகள், குறுக்குவழிகளுடன்.</p>
-          <p data-en>1,200+ bilingual questions with step-by-step solutions and shortcuts.</p></div>
-        <div class="card"><div class="ic" style="background:var(--green)">அ</div>
-          <h3 data-ta>பொதுத்தமிழ் + சமச்சீர் பாடங்கள்</h3><h3 data-en>General Tamil + Samacheer lessons</h3>
-          <p data-ta>இலக்கணம், இலக்கியம், இந்திய அரசியலமைப்பு – சமச்சீர் 6 முதல் 12 வகுப்புப் பாடநூல்களின்படி.</p>
-          <p data-en>Grammar, literature and the Indian Constitution, following the Samacheer Class 6–12 textbooks.</p></div>
-        <div class="card"><div class="ic" style="background:var(--blue)">AI</div>
-          <h3 data-ta>AI ஆசிரியர் (Ask)</h3><h3 data-en>AI tutor (Ask)</h3>
-          <p data-ta>எந்த TNPSC தலைப்பையும் தமிழிலோ ஆங்கிலத்திலோ கேளுங்கள் – பாடநூல் ஆதாரத்துடன் விடை.</p>
-          <p data-en>Ask any TNPSC topic in Tamil or English – answers come from the textbooks, with the source.</p></div>
-        <div class="card"><div class="ic" style="background:var(--red)">★</div>
-          <h3 data-ta>நடப்பு நிகழ்வுகள்</h3><h3 data-en>Current affairs</h3>
-          <p data-ta>ஒவ்வொரு மாதமும் இருமொழி நடப்பு நிகழ்வுகள், வினாக்களுடன்.</p>
-          <p data-en>Bilingual current-affairs facts and questions every month.</p></div>
+          <p data-ta>தேர்வு அறையில் எழுதுவது போலவே முழு வினாத்தாளை நேரக் கணக்குடன் OMR தாளில் எழுதுங்கள்; உங்கள் மதிப்பெண் உடனே தெரியும்.</p>
+          <p data-en>Write whole papers on an OMR sheet against the clock, like the exam hall – and see your score instantly.</p></div>
+        <div class="card"><div class="ic" style="background:#e3a400">அ</div>
+          <h3 data-ta>பொதுத்தமிழ் முழுமையாக</h3><h3 data-en>General Tamil, complete</h3>
+          <p data-ta>இலக்கணம், இலக்கியம், நூல் – நூலாசிரியர், பொருள் உணர்தல், மொழிபெயர்ப்பு, திருக்குறள், புதிய சொற்கள் 479 – சமச்சீர் பாடநூல்களின்படி.</p>
+          <p data-en>Grammar, literature, books and authors, comprehension, translation, Thirukkural and 479 new words – following the Samacheer books.</p></div>
+        <div class="card"><div class="ic" style="background:var(--green)">📚</div>
+          <h3 data-ta>பாடவாரிப் பயிற்சி – 7,174</h3><h3 data-en>Subject practice – 7,174</h3>
+          <p data-ta>வரலாறு, அரசியலமைப்பு, பொருளாதாரம், புவியியல், அறிவியல், தமிழ் இலக்கியம் – 3,441 பாடப் பயிற்சி வினாக்கள், TNPSC குறிப்புகளிலிருந்து 3,733 வினாக்கள்; ஒவ்வொன்றுக்கும் விளக்கம்.</p>
+          <p data-en>History, Polity, Economy, Geography, Science, Tamil literature – 3,441 subject drills plus 3,733 questions from the TNPSC notes, each with an explanation.</p></div>
+        <div class="card"><div class="ic" style="background:var(--blue)">∑</div>
+          <h3 data-ta>திறனறிவு – 1,300+</h3><h3 data-en>Aptitude – 1,300+</h3>
+          <p data-ta>சதவீதம், விகிதம், வட்டி, வேலை–நேரம், தொடர் எண்கள் – படிப்படியான தீர்வுகளும் குறுக்குவழிகளும், தமிழிலும் ஆங்கிலத்திலும்.</p>
+          <p data-en>Percentage, ratio, interest, time and work, number series – step-by-step solutions and shortcuts, in Tamil and English.</p></div>
+        <div class="card"><div class="ic" style="background:var(--red)">📝</div>
+          <h3 data-ta>TNPSC குறிப்புகள் – 383 தொகுப்புகள்</h3><h3 data-en>TNPSC notes – 383 documents</h3>
+          <p data-ta>குரூப் 4 பாடத்திட்ட வரிசையில் 9,752 பக்கக் குறிப்புகள்; ஒவ்வொரு தலைப்புக்கும் எந்தச் சமச்சீர் நூலில், எந்தப் பக்கத்தில் படிக்க வேண்டும் என்ற வழிகாட்டி.</p>
+          <p data-en>9,752 pages of notes in Group 4 syllabus order, plus the Samacheer book and page to read for every topic.</p></div>
+        <div class="card"><div class="ic" style="background:#e3a400">★</div>
+          <h3 data-ta>நடப்பு நிகழ்வுகள் – மாதந்தோறும்</h3><h3 data-en>Current affairs – every month</h3>
+          <p data-ta>ஜூன்–நவம்பர் 2026: 361 முக்கிய நிகழ்வுகள், 715 வினாக்கள். ஒவ்வொரு மாதமும் புதிய தொகுப்பு; அரசுத் திட்டங்கள், பெயர் மாற்றங்கள், காலவரிசை.</p>
+          <p data-en>June–November 2026: 361 key facts and 715 questions, a new pack every month – plus schemes, renamed places and a timeline.</p></div>
+        <div class="card"><div class="ic" style="background:var(--green)">AI</div>
+          <h3 data-ta>AI ஆசிரியர் – உங்கள் கைபேசியிலேயே</h3><h3 data-en>AI tutor – on your phone</h3>
+          <p data-ta>எந்தத் தலைப்பையும் தமிழிலோ ஆங்கிலத்திலோ கேளுங்கள்; வினாவைப் புகைப்படம் எடுத்தும் கேட்கலாம். சமச்சீர் பாடநூல் ஆதாரத்துடன் விடை.</p>
+          <p data-en>Ask any topic in Tamil or English – or snap a photo of a question. Answers come from the Samacheer textbooks, with the source.</p></div>
+        <div class="card"><div class="ic" style="background:var(--blue)">⚖</div>
+          <h3 data-ta>இந்திய அரசியலமைப்பு – பிரிவு பிரிவாக</h3><h3 data-en>Indian Constitution – article by article</h3>
+          <p data-ta>ஒவ்வொரு பிரிவும் எளிய தமிழில் விளக்கம், முக்கியத் திருத்தங்களுடன்.</p>
+          <p data-en>Every article explained in simple Tamil, with the key amendments.</p></div>
+        <div class="card"><div class="ic" style="background:var(--red)">🔁</div>
+          <h3 data-ta>1-4-7 மீள்பார்வை</h3><h3 data-en>1-4-7 revision</h3>
+          <p data-ta>படித்ததை 1, 4, 7-ஆம் நாளில் மீண்டும் பார்த்து நினைவில் நிறுத்துங்கள்; நினைவு அட்டைகள், உங்கள் சொந்தக் குறிப்புகள், தினசரி நினைவூட்டல்.</p>
+          <p data-en>Revise on day 1, 4 and 7 so it sticks – flashcards, your own notes and a daily study reminder.</p></div>
+        <div class="card"><div class="ic" style="background:#e3a400">🎯</div>
+          <h3 data-ta>நீங்கள் எழுதக்கூடிய தேர்வுகள்</h3><h3 data-en>Which exams can you take?</h3>
+          <p data-ta>உங்கள் கல்வித் தகுதி, வயது, பிரிவை உள்ளிட்டால் நீங்கள் எழுதக்கூடிய TNPSC பதவிகள் உடனே தெரியும்.</p>
+          <p data-en>Enter your qualification, age and category to see the TNPSC posts you can apply for.</p></div>
+        <div class="card"><div class="ic" style="background:var(--green)">📖</div>
+          <h3 data-ta>சமச்சீர் 148 நூல்கள்</h3><h3 data-en>148 Samacheer books</h3>
+          <p data-ta>6 முதல் 12 வகுப்பு வரையிலான சமச்சீர் பாடநூல்களைச் செயலியிலேயே திறந்து படியுங்கள்.</p>
+          <p data-en>Open the Samacheer textbooks for Class 6 to 12 right inside the app.</p></div>
       </div>
+    </section>
+
+    <section class="inspire">
+      <div class="quote">
+        <p data-ta>«ஒவ்வொரு நாளும் 50 வினாக்கள் – தேர்வு நாளுக்குள் <span class="qt">1,300</span> வினாக்கள்.<br>வெற்றி பெறுபவர்கள் கூடுதலாகப் படிப்பதில்லை; <span class="g">சரியானதைத் தினமும் படிக்கிறார்கள்.</span>»</p>
+        <p data-en>“50 questions a day – <span class="qt">1,300</span> questions by exam day.<br>Toppers don’t study more; <span class="g">they study the right things every day.</span>”</p>
+      </div>
+    </section>
+
+    <section id="pro">
+      <h2 data-ta>இன்று இலவசம். <span class="g">Pro</span> – தேர்வு வரை தடையின்றி.</h2>
+      <h2 data-en>Free today. <span class="g">Pro</span> – no limits till your exam.</h2>
+      <div class="plans">
+        <div class="plan">
+          <div class="tag" style="background:var(--green)" data-ta>இப்போது</div><div class="tag" style="background:var(--green)" data-en>Now</div>
+          <h3 data-ta>10 ஜனவரி 2027 வரை இலவசம்</h3><h3 data-en>Free until 10 January 2027</h3>
+          <p class="price">₹0</p>
+          <ul>
+            <li data-ta>அனைத்துப் பகுதிகளும் அனைவருக்கும்</li><li data-en>Every section, for everyone</li>
+            <li data-ta>தினசரி வரம்பு இல்லை</li><li data-en>No daily limits</li>
+            <li data-ta>கணக்கு, பதிவு எதுவும் தேவையில்லை</li><li data-en>No account or sign-up</li>
+          </ul>
+        </div>
+        <div class="plan pro">
+          <div class="tag" style="background:var(--blue)" data-ta>பரிந்துரை</div><div class="tag" style="background:var(--blue)" data-en>Recommended</div>
+          <h3>GoKalvi Pro</h3>
+          <p class="price">₹99<small data-ta> / மாதம்</small><small data-en> / month</small></p>
+          <p class="sub" data-ta>அல்லது ₹999 / ஆண்டு (₹189 சேமிப்பு) · 7 நாள் இலவசச் சோதனை</p>
+          <p class="sub" data-en>or ₹999 / year (save ₹189) · 7-day free trial</p>
+          <ul>
+            <li data-ta>எல்லாப் பகுதிகளும் – தினசரி வரம்பு இல்லாமல்</li><li data-en>Everything, without daily limits</li>
+            <li data-ta>விளம்பரம் இல்லை</li><li data-en>No ads</li>
+            <li data-ta>இணையம் இல்லாமலும் படிக்கலாம் (7 நாளுக்கு ஒருமுறை இணைத்தால் போதும்)</li><li data-en>Study offline (connect once every 7 days)</li>
+            <li data-ta>Google Play மூலம் பாதுகாப்பான கட்டணம்; எப்போது வேண்டுமானாலும் ரத்து செய்யலாம்</li><li data-en>Safe payment via Google Play; cancel any time</li>
+          </ul>
+        </div>
+      </div>
+      <p class="note" data-ta>11 ஜனவரி 2027 முதல் இலவசப் பயனர்களுக்கு ஒவ்வொரு பகுதியிலும் தினசரி மாதிரி, விளம்பரங்களுடன் (இணைய இணைப்பு தேவை).</p>
+      <p class="note" data-en>From 11 January 2027, free users get a daily sample in every section, with ads (needs internet).</p>
     </section>
 
     <section>
@@ -200,13 +282,13 @@ html[lang=en] body{font-family:"Poppins","Noto Sans Tamil",system-ui,sans-serif}
         <div class="step"><b data-ta>இன்றே பயிற்சியைத் தொடங்குங்கள்</b><b data-en>Start practising today</b><p data-ta>10 ஜனவரி 2027 வரை எல்லாம் இலவசம்.</p><p data-en>Everything is free until 10 January 2027.</p></div>
       </div>
     </section>
-
     <section>
       <div class="final">
         <h2 data-ta>ஒவ்வொரு நாளும் முக்கியம் – <span class="g">இன்றே தொடங்குங்கள்</span></h2>
         <h2 data-en>Every day counts – <span class="g">start today</span></h2>
         <div class="cta">
-          <a class="btn install" href="https://play.google.com/store/apps/details?id=com.prasa.tutor" rel="noopener"><span class="ring" aria-hidden="true"></span>
+          <a class="btn install" href="https://play.google.com/store/apps/details?id=com.prasa.tutor" rel="noopener">
+            <span class="ring" aria-hidden="true"></span>
             <svg class="play" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M7 5.5 27.5 26 7 46.5c-.6-.4-1-1.1-1-2V7.5c0-.9.4-1.6 1-2z"/><path fill="#34A853" d="M34.3 19.2 27.5 26 7 5.5c.3-.2.7-.3 1.1-.3.4 0 .8.1 1.2.3l25 13.7z"/><path fill="#EA4335" d="M34.3 32.8 9.3 46.5c-.4.2-.8.3-1.2.3-.4 0-.8-.1-1.1-.3L27.5 26l6.8 6.8z"/><path fill="#FBBC05" d="M42 26c0 .9-.5 1.7-1.3 2.1l-6.4 3.7-7.4-7.3 7.4-7.3 6.4 3.6c.8.5 1.3 1.3 1.3 2.2z"/></svg>
             <span class="t"><small data-ta>இலவசம் · Google Play</small><small data-en>FREE · GET IT ON GOOGLE PLAY</small><span data-ta>இப்போதே பதிவிறக்குங்கள்</span><span data-en>Install now</span></span>
           </a>
@@ -252,7 +334,7 @@ html[lang=en] body{font-family:"Poppins","Noto Sans Tamil",system-ui,sans-serif}
   var now=Date.now();
   var startToday=now-((now+5.5*3600*1000)%86400000);
   var d=Math.round((exam-startToday)/86400000);
-  if(d>0){document.getElementById('days').textContent=d;document.getElementById('count').hidden=false;}
+  if(d>0){document.getElementById('days').textContent=d;document.getElementById('count').hidden=false;document.querySelectorAll('.qt').forEach(function(e){e.textContent=(d*50).toLocaleString('en-IN')});}else{var q=document.querySelector('.inspire');if(q)q.hidden=true;}
 
   // Sticky install bar appears once the first button scrolls out of view.
   var bar=document.getElementById('bar'), first=document.querySelector('.hero .install');
