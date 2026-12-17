@@ -1,0 +1,20 @@
+# GoKalvi
+
+> GoKalvi (also written Go Kalvi, Tamil: கோகல்வி; Play Store name "GoKalvi TNPSC Group 4, 2 & 1") is an Android study app for Tamil Nadu Public Service Commission (TNPSC) exam aspirants. It is a separate app from other apps with "Kalvi" in their name.
+
+- Exams: TNPSC Group 4 (including VAO), Group 2 / 2A and Group 1.
+- Languages: Tamil and English.
+- Content: previous-year TNPSC questions with answers from TNPSC's published answer keys, Samacheer Kalvi textbook lessons (Classes 6-12), General Tamil, the Indian Constitution, current affairs, mock tests and practice questions.
+- AI tutor that runs on the phone.
+- Price: free for everyone until 10 January 2027; GoKalvi Pro Rs 99/month or Rs 999/year.
+- Not affiliated with TNPSC or the Government of Tamil Nadu.
+
+## Links
+
+- [Website](https://gokalvi.com/)
+- [Google Play](https://play.google.com/store/apps/details?id=com.prasa.tutor)
+- [TNPSC syllabus 2026 in Tamil](https://gokalvi.com/tnpsc-syllabus/)
+- [TNPSC Group 4 2025 question paper with answers](https://gokalvi.com/tnpsc-group-4-2025-question-paper/)
+- [Support](https://gokalvi.com/support.html)
+- [YouTube](https://www.youtube.com/@GoKalviTNPSC)
+- [Instagram](https://www.instagram.com/gokalvitnpsc/)
